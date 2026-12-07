@@ -1,1 +1,21 @@
+## 💻 Works
 
+- _Frontend Developer (Jul 2025 — Now)_
+
+## 🌱 Experiences
+
+- _Samsung Software Academy For Youth (SSAFY) 11th (Jan 2024 — Dec 2024)_
+
+## 🛠 Skills
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square)
+
+## 📍 Contributions
+
+- mui/base-ui([#6447](https://github.com/mui/base-ui/pull/6447)) - _Highlight the first item when ArrowDown reopens Combobox during the exit transition_
+- software-mansion/react-native-gesture-handler([#4720](https://github.com/software-mansion/react-native-gesture-handler/pull/4720)) - _Accept explicit undefined in Pressable's optional props_
