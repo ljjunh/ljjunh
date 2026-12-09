@@ -15,6 +15,6 @@
 ![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white)
 
 ## 📍 Contributions
-
+- toss/es-toolkit([#2241](https://github.com/toss/es-toolkit/pull/2241)) - _Return false for NaN and Infinity in isJSONValue_
 - mui/base-ui([#6447](https://github.com/mui/base-ui/pull/6447)) - _Highlight the first item when ArrowDown reopens Combobox during the exit transition_
 - software-mansion/react-native-gesture-handler([#4720](https://github.com/software-mansion/react-native-gesture-handler/pull/4720)) - _Accept explicit undefined in Pressable's optional props_
