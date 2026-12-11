@@ -15,9 +15,10 @@
 ![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=react%20query&logoColor=white)
 
 ## 📍 Contributions
-- ⭕️ react-hook-form/react-hook-form([#14108](https://github.com/react-hook-form/react-hook-form/pull/14108)) - _fix(setValues): clone the values passed in instead of keeping them by reference_
+- ⭕️ react-hook-form([#14108](https://github.com/react-hook-form/react-hook-form/pull/14108)) - _fix(setValues): clone the values passed in instead of keeping them by reference_
 - ⭕️ toss/es-toolkit([#2241](https://github.com/toss/es-toolkit/pull/2241)) - _Return false for NaN and Infinity in isJSONValue_
 - ⭕️ toss/es-toolkit([#2246](https://github.com/toss/es-toolkit/pull/2246)) - _Preserve this context in before and after_
 - ⭕️ toss/es-toolkit([#2251](https://github.com/toss/es-toolkit/pull/2251)) - _fix[negate]: preserve this context_
 - ⭕️ mui/base-ui([#6447](https://github.com/mui/base-ui/pull/6447)) - _Highlight the first item when ArrowDown reopens Combobox during the exit transition_
-- ⭕️ software-mansion/react-native-gesture-handler([#4720](https://github.com/software-mansion/react-native-gesture-handler/pull/4720)) - _Accept explicit undefined in Pressable's optional props_
+- ⭕️ react-native-gesture-handler([#4720](https://github.com/software-mansion/react-native-gesture-handler/pull/4720)) - _Accept explicit undefined in Pressable's optional props_
+- ⭕️ react-native-google-mobile-ads([#1028](https://github.com/invertase/react-native-google-mobile-ads/pull/1028)) - _fix(hooks): skip a destroyed fullscreen ad when effects reconnect_
