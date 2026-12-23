@@ -16,6 +16,7 @@
 
 ## 📍 Contributions
 - ⭕️ react-hook-form([#14108](https://github.com/react-hook-form/react-hook-form/pull/14108)) - _fix(setValues): clone the values passed in instead of keeping them by reference_
+- ⭕️ toss/es-toolkit([#2290](https://github.com/toss/es-toolkit/pull/2290)) - _fix[xorBy, xorWith]: exclude values shared by non-adjacent arrays_
 - ⭕️ toss/es-toolkit([#2283](https://github.com/toss/es-toolkit/pull/2283)) - _fix[isEqual, isEqualWith]: compare Float16Arrays by their values_
 - ⭕️ toss/es-toolkit([#2267](https://github.com/toss/es-toolkit/pull/2267)) - _fix[isEqual, isEqualWith]: compare the bytes of DataViews_
 - ⭕️ toss/es-toolkit([#2251](https://github.com/toss/es-toolkit/pull/2251)) - _fix[negate]: preserve this context_
